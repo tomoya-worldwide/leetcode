@@ -6,6 +6,11 @@ https://1kohei1.com/leetcode/
 
 これを60問に対してやります。終わったら以前の方法でやりなおしてもいいでしょう。
 
+参考にする方
+dxxsxsxkx　https://github.com/dxxsxsxkx/leetcode
+gt32 https://github.com/5103246/LeetCode_Arai60
+北野和紀 https://github.com/kazuki-official/leetcode
+
 ## 練習方法(2周目想定)
 - Step1
 - 答えを見ずに考えて、5分考えて分からなかったら答えを見る
