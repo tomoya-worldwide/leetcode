@@ -8,8 +8,8 @@ https://1kohei1.com/leetcode/
 
 参考にする方
 dxxsxsxkx　https://github.com/dxxsxsxkx/leetcode
-gt32 https://github.com/5103246/LeetCode_Arai60
-北野和紀 https://github.com/kazuki-official/leetcode
+5103246 https://github.com/5103246/LeetCode_Arai60
+kitano-kazuki https://github.com/kazuki-official/leetcode
 
 ## 練習方法(2周目想定)
 - Step1
