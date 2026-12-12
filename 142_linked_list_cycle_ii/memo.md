@@ -1,4 +1,4 @@
-# Linked List Cycle
+# Linked List Cycle II
 
 * 問題: https://leetcode.com/problems/linked-list-cycle-ii/
 * 言語: C++
